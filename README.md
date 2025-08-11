@@ -255,17 +255,8 @@ To run this project, you will need to add the following environment variables to
 
 
 
-## Contact
-
-If you want to contact me, you can reach me through below handles.
-
-[![linkedin](https://img.shields.io/badge/Anshul_Parihar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshul-parihar-8251a4206/)
-[![GitHub](https://img.shields.io/badge/Anshul_Parihar-20232A?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/Anshul-Parihar)
-
-© 2024 Anshul Parihar
-
-
 
 ## Show your support
 
 Give a ⭐️ if you like this project!
+
