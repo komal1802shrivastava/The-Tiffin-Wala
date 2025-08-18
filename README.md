@@ -152,11 +152,6 @@ This project was built using React, Redux, Material UI, HTML,Tailwind CSS, JavaS
 
 
 
-```
-Using HTTPS
-
-git clone https://github.com/Anshul-Parihar/TheTiffinWala.git
-```
 
 + Open terminal on your workspace with
 
@@ -259,5 +254,6 @@ To run this project, you will need to add the following environment variables to
 ## Show your support
 
 Give a ⭐️ if you like this project!
+
 
 
