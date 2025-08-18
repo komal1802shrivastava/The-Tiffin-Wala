@@ -149,7 +149,7 @@ This project was built using React, Redux, Material UI, HTML,Tailwind CSS, JavaS
 ### Setup
 
 
-The project repository can be found in [GitHub link](https://github.com/Anshul-Parihar/TheTiffinWala) or just clone the project using this command.
+
 
 
 ```
@@ -259,4 +259,5 @@ To run this project, you will need to add the following environment variables to
 ## Show your support
 
 Give a ⭐️ if you like this project!
+
 
